@@ -25,8 +25,8 @@ if missing:
 
 bot = telebot.TeleBot(API_KEY)
 BASE_URL = os.getenv("BASE_URL")
-INIT_URL = f"{BASE_URL}/v1/auth/init" #send OTP
-CRED_URL = f"{BASE_URL}/v1/auth/credential" #verify OTP
+INIT_URL = f"{BASE_URL}/v1/auth/init"  # send OTP
+CRED_URL = f"{BASE_URL}/v1/auth/credential"  # verify OTP
 # VENDOR_CREATE_URL برای ساخت وندور جدید
 # VENDOR_DELETE_URL برای حذف وندور (دمو)
 # RESOLVE_USER_URL برای شناسایی کاربر بر اساس شماره موبایل
@@ -62,7 +62,6 @@ def kb_main():
     for name in USERS.keys():
         kb.add(types.KeyboardButton(name))
     return kb
-
 
 
 def kb_back_only():
@@ -474,7 +473,7 @@ def create_staff(title: str, chat_id: int):
 
 
     except requests.RequestException:
-        bot.send_message(chat_id, "❌ خطای شبکه؛ بعداً تلاش کنید.", reply_markup=kb_finish())
+        bot.send_message(chat_id, "❌ خطای شبکهلهف؛ بعداً تلاش کنید.", reply_markup=kb_finish())
         states[chat_id] = {**st, "stage": "finish"}
 
 

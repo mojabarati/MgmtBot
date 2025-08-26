@@ -54,3 +54,9 @@ coverage.xml
 
 # Logs
 *.log
+
+#Qodana
+.qodana/
+qodana.sarif.json
+qodana.yaml
+
